@@ -18,7 +18,7 @@ To check the file, compare it with the `.sha256` file beside it:
 Get-FileHash .\Stillstar-Launcher-Setup.exe
 ```
 
-A new version of the launcher is installed over the old one with the same file. To remove it, use the list of apps in the Windows settings. Saved games stay.
+From version 0.2.0 on, the launcher keeps itself and the game up to date; this can be switched off in its settings. Version 0.1.0 cannot do that yet: install the newest file over it once. To remove it, use the list of apps in the Windows settings. Saved games stay.
 
 ## Licences
 

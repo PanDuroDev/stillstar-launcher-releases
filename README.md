@@ -20,6 +20,12 @@ Get-FileHash .\Stillstar-Launcher-Setup.exe
 
 From version 0.2.0 on, the launcher keeps itself and the game up to date; this can be switched off in its settings. Version 0.1.0 cannot do that yet: install the newest file over it once. To remove it, use the list of apps in the Windows settings. Saved games stay.
 
+## Settings
+
+A download can be limited to any speed, and can go on beside the clock when the launcher is closed.
+
+![The settings of the launcher](settings.webp)
+
 ## Licences
 
 [THIRD_PARTY.md](THIRD_PARTY.md) names the fonts, icons, and libraries in the launcher.
